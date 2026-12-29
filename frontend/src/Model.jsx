@@ -20,7 +20,7 @@ function Reliability({ rows }) {
   )
 }
 
-function RealCheck({ v }) {
+function RealCheck({ v, nDays }) {
   const rows = [['Our hotspots', v.match.all.rate], ['Ours, seen on 2+ days', v.match.repeat.rate], ['Random points nearby', v.match.all.nearby.rate], ['Random points anywhere', v.match.all.anywhere.rate]]
   return (
     <section className="wide">
@@ -29,13 +29,13 @@ function RealCheck({ v }) {
       <div className="hbars long">
         {rows.map(([k, x], i) => <div key={k}><span>{k}</span><span className="track"><i className={i > 1 ? 'null' : ''} style={{ width: pct(x) }} /></span><b>{pct(x)}</b></div>)}
       </div>
-      <p className="after">Our hotspots match far more often than luck would explain ({v.match.all.matched} of {v.match.all.hotspots}). In the other direction, we found {v.clusters.found} of the {v.clusters.visible} places with repeated 2021 plumes that were visible in these ten days.</p>
+      <p className="after">Our hotspots match far more often than luck would explain ({v.match.all.matched} of {v.match.all.hotspots}). In the other direction, we found {v.clusters.found} of the {v.clusters.visible} places with repeated 2021 plumes that were visible in these {nDays} days.</p>
       <p className="muted">This supports the locations but does not prove any single leak. Both studies use the same satellite, so they can share its errors, and the list is from five years earlier.</p>
     </section>
   )
 }
 
-export default function Model({ metrics: m, validation: v }) {
+export default function Model({ metrics: m, validation: v, nDays }) {
   const { model, baseline } = m.objects
   const rows = [
     ['Detections that are real plumes', pct(model.precision), pct(baseline.precision)],
@@ -49,7 +49,7 @@ export default function Model({ metrics: m, validation: v }) {
         <h2>How these numbers were measured</h2>
         <p>Nobody has a complete list of real leaks over India, so accuracy is measured on <b>simulated plumes</b> placed in real cloud, terrain, brightness and wind conditions from days the model never trained on. Accuracy on real leaks is not known, and is probably lower.</p>
       </section>
-      {v && <RealCheck v={v} />}
+      {v && <RealCheck v={v} nDays={nDays} />}
       <section>
         <h2>AI model against a simple rule</h2>
         <p className="muted">The simple rule marks any area far above the scene’s noise level. {model.plumes} test plumes in {m.scenes.test} scenes.</p>
@@ -85,7 +85,7 @@ export default function Model({ metrics: m, validation: v }) {
         <ul>
           <li>A satellite pixel covers about 5.5 × 7 km. The map shows an area to investigate, not a building.</li>
           <li>Spread-out sources such as rice fields, wetlands and cattle are treated as background.</li>
-          <li>Ten days shows short-term change, not a trend.</li>
+          <li>{nDays} days in one season show short-term change, not a yearly trend.</li>
         </ul>
       </section>
     </main>

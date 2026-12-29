@@ -86,13 +86,13 @@ export default function Explore({ config, scenes, hotspots, validation }) {
         <div className="days">
           <button className="toggle" aria-pressed={allDays} onClick={() => { setAllDays(true); setPlaying(false) }}>All days</button>
           <button className="toggle" aria-pressed={playing} onClick={() => { setAllDays(false); setPlaying(!playing) }}>{playing ? 'Pause' : 'Play days'}</button>
-          <div className="bars" role="group" aria-label="Detections per day">
+          <div className={perDay.length > 12 ? 'bars many' : 'bars'} role="group" aria-label="Detections per day">
             {perDay.map((d) => (
               <button key={d.day} aria-pressed={!allDays && d.day === day} onClick={() => { choose(d.day); setPlaying(false) }}
                 title={`${fmtDay(d.day)}: ${d.n} detections, ${pct(d.coverage)} of the map observed`}>
                 <span className="n">{d.n}</span>
                 <span className="bar" style={{ height: `${(d.n / maxN) * 28}px` }} />
-                <span>{fmtDay(d.day)}</span>
+                <span>{perDay.length > 12 ? +d.day.slice(8) : fmtDay(d.day)}</span>
               </button>
             ))}
           </div>

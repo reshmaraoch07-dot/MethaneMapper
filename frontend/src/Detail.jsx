@@ -8,6 +8,7 @@ function RateChart({ h }) {
   const W = 320, H = 150, L = 34, B = 22, T = 10
   const max = Math.max(...h.detections.map((d) => d.rate_high)) * 1.08
   const step = [5, 10, 20, 25, 50, 100, 200, 250, 500, 1000].find((s) => max / s <= 5) ?? 2000
+  const slot = (W - L) / h.history.length
   const x = (i) => L + ((i + 0.5) / h.history.length) * (W - L)
   const y = (v) => T + (1 - v / max) * (H - T - B)
   return (
@@ -17,14 +18,14 @@ function RateChart({ h }) {
         {Array.from({ length: Math.floor(max / step) + 1 }, (_, i) => i * step).map((v) => (
           <g key={v}><line className="grid" x1={L} x2={W} y1={y(v)} y2={y(v)} /><text x={L - 5} y={y(v) + 3.5} textAnchor="end">{v}</text></g>
         ))}
-        {h.history.map((d, i) => <text key={d.day} x={x(i)} y={H - 6} textAnchor="middle">{+d.day.slice(8)}</text>)}
+        {h.history.map((d, i) => (h.history.length <= 12 || i === 0 || (i + 1) % 5 === 0) && <text key={d.day} x={x(i)} y={H - 6} textAnchor="middle">{+d.day.slice(8)}</text>)}
         {h.detections.map((d) => {
           const i = h.history.findIndex((s) => s.day === d.day)
           return (
             <g key={d.day} onMouseEnter={() => setHover(d)} onMouseLeave={() => setHover(null)}>
-              <rect x={x(i) - 13} y={T} width="26" height={H - T - B} fill="transparent" />
+              <rect x={x(i) - slot / 2} y={T} width={slot} height={H - T - B} fill="transparent" />
               <line className="range" x1={x(i)} x2={x(i)} y1={y(d.rate_low)} y2={y(d.rate_high)} />
-              <circle className="mark" cx={x(i)} cy={y(d.rate)} r="4.5" />
+              <circle className="mark" cx={x(i)} cy={y(d.rate)} r={h.history.length > 12 ? 3.5 : 4.5} />
             </g>
           )
         })}

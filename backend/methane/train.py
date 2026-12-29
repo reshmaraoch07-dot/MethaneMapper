@@ -1,6 +1,6 @@
 """Train the ensemble, calibrate it, and measure it on held-out scenes.
 
-    python -m methane.train                   (about 13 minutes on a laptop CPU)
+    python -m methane.train                   (13-20 minutes on a laptop CPU)
     python -m methane.train --calibrate-only  (keep the networks, about 1 minute)
 
 Scenes from days 1-6 are used for training, 7-8 for calibration, 9-10 for the
@@ -122,7 +122,7 @@ def main():
     reuse = parser.parse_args().calibrate_only
     t0 = time.time()
     days = sorted(C.GRIDS.glob("*.npz"))
-    split = {"train": (days[:6], 0 if reuse else N_TRAIN, 0), "cal": (days[6:8], N_CAL, 10_000), "test": (days[8:], N_TEST, 20_000)}
+    split = {"train": (days[:6], 0 if reuse else N_TRAIN, 0), "cal": (days[6:8], N_CAL, 10_000), "test": (days[8:], N_TEST, 30_000)}
     C.MODELS.mkdir(exist_ok=True)
     with ProcessPoolExecutor(5) as pool:
         data = {k: list(pool.map(make_example, [(ds[i % len(ds)], base + i) for i in range(n)], chunksize=8))

@@ -42,7 +42,7 @@ export default function App() {
         </main>
       )}
       {!error && !data && <main className="message"><p>Loading satellite data…</p></main>}
-      {data && (tab === 'map' ? <Explore {...data} /> : <Model metrics={data.metrics} validation={data.validation} />)}
+      {data && (tab === 'map' ? <Explore {...data} /> : <Model metrics={data.metrics} validation={data.validation} nDays={data.scenes.length} />)}
     </div>
   )
 }

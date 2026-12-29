@@ -39,8 +39,8 @@ Integrated mass enhancement: rate = wind speed x extra methane mass / plume leng
 Different days: 1-6 March for training, 7-8 for calibration, 9-10 for testing. We also compare with a simple threshold rule.
 
 **How do you know the real hotspots are not random?**
-We compared them with 768 plumes over our map that scientists published for 2021 (Schuit et al. 2023). 62% of our
-hotspots have one within 40 km, against 19-24% for random points. For hotspots seen on two or more days it is 79%.
+We compared them with 768 plumes over our map that scientists published for 2021 (Schuit et al. 2023). 61% of our
+hotspots have one within 40 km, against 19-26% for random points. For hotspots seen on two or more days it is 83%.
 We found about half (15 of 31) of the places with repeated 2021 plumes. Both lists use the same satellite, so this is
 support, not proof.
 

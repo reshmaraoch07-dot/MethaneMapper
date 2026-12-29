@@ -97,3 +97,5 @@ th, td { text-align: left; padding: 6px 8px 6px 0; border-bottom: 1px solid var(
 td:first-child { white-space: nowrap; } .model td:first-child { white-space: normal; }
 .hbars.long div { grid-template-columns: 190px 1fr 44px; } .track .null { background: var(--low); } .after { margin-top: 14px; }
 .model a { color: var(--series); }
+.bars.many button { min-width: 23px; padding: 2px; } .bars.many .bar { width: 14px; } .bars.many { gap: 1px; }
+@media (min-width: 861px) { .bars.many { overflow: visible; } }

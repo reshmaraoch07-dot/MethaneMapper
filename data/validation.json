@@ -6,68 +6,68 @@
  "published_plumes": 774,
  "match": {
   "all": {
-   "hotspots": 53,
-   "matched": 33,
-   "rate": 0.6226415094339622,
+   "hotspots": 57,
+   "matched": 35,
+   "rate": 0.6140350877192983,
    "anywhere": {
-    "rate": 0.18893396226415096,
+    "rate": 0.1889736842105263,
     "p": 0.0004997501249375312
    },
    "nearby": {
-    "rate": 0.23858490566037738,
+    "rate": 0.2635877192982456,
     "p": 0.0004997501249375312
    }
   },
   "repeat": {
-   "hotspots": 19,
-   "matched": 15,
-   "rate": 0.7894736842105263,
+   "hotspots": 23,
+   "matched": 19,
+   "rate": 0.8260869565217391,
    "anywhere": {
-    "rate": 0.18986842105263155,
+    "rate": 0.186,
     "p": 0.0004997501249375312
    },
    "nearby": {
-    "rate": 0.26671052631578945,
+    "rate": 0.27358695652173914,
     "p": 0.0004997501249375312
    }
   },
   "single": {
    "hotspots": 34,
-   "matched": 18,
-   "rate": 0.5294117647058824,
+   "matched": 16,
+   "rate": 0.47058823529411764,
    "anywhere": {
-    "rate": 0.1884117647058823,
+    "rate": 0.19098529411764703,
     "p": 0.0004997501249375312
    },
    "nearby": {
-    "rate": 0.22286764705882353,
-    "p": 0.0004997501249375312
+    "rate": 0.2568235294117647,
+    "p": 0.0034982508745627187
    }
   },
   "no_warning": {
-   "hotspots": 34,
-   "matched": 21,
-   "rate": 0.6176470588235294,
+   "hotspots": 40,
+   "matched": 26,
+   "rate": 0.65,
    "anywhere": {
-    "rate": 0.18905882352941175,
+    "rate": 0.19016249999999998,
     "p": 0.0004997501249375312
    },
    "nearby": {
-    "rate": 0.22776470588235292,
+    "rate": 0.2581,
     "p": 0.0004997501249375312
    }
   },
   "warning": {
-   "hotspots": 19,
-   "matched": 12,
-   "rate": 0.631578947368421,
+   "hotspots": 17,
+   "matched": 9,
+   "rate": 0.5294117647058824,
    "anywhere": {
-    "rate": 0.18871052631578944,
-    "p": 0.0004997501249375312
+    "rate": 0.18617647058823528,
+    "p": 0.0009995002498750624
    },
    "nearby": {
-    "rate": 0.2579473684210526,
-    "p": 0.0009995002498750624
+    "rate": 0.2765,
+    "p": 0.02048975512243878
    }
   }
  },
@@ -137,7 +137,7 @@
     "type": "Coal",
     "place": "12 km S of Dhanbad",
     "days_visible": 4,
-    "found": false
+    "found": true
    },
    {
     "lat": 31.42,
@@ -182,7 +182,7 @@
     "type": "Landfill/Urban",
     "place": "Near Islamabad (Pakistan)",
     "days_visible": 4,
-    "found": false
+    "found": true
    },
    {
     "lat": 23.29,
@@ -263,7 +263,7 @@
     "type": "Coal",
     "place": "99 km NW of Bhubaneswar",
     "days_visible": 2,
-    "found": true
+    "found": false
    },
    {
     "lat": 27.25,
@@ -290,7 +290,7 @@
     "type": "Landfill/Urban",
     "place": "42 km N of Dhaka (Bangladesh)",
     "days_visible": 2,
-    "found": true
+    "found": false
    },
    {
     "lat": 21.17,
@@ -368,19 +368,19 @@
  },
  "hotspots": {
   "1": {
+   "plumes": 6,
+   "type": "Oil"
+  },
+  "2": {
+   "plumes": 20,
+   "type": "Landfill/Urban"
+  },
+  "3": {
    "plumes": 56,
    "type": "Landfill/Urban"
   },
-  "2": {
-   "plumes": 17,
-   "type": "Oil"
-  },
-  "3": {
-   "plumes": 6,
-   "type": "Gas"
-  },
   "4": {
-   "plumes": 18,
+   "plumes": 3,
    "type": "Landfill/Urban"
   },
   "5": {
@@ -388,47 +388,47 @@
    "type": "Landfill/Urban"
   },
   "6": {
-   "plumes": 7,
-   "type": "Landfill/Urban"
+   "plumes": 6,
+   "type": "Gas"
   },
   "7": {
    "plumes": 6,
    "type": "Landfill/Urban"
   },
   "8": {
-   "plumes": 13,
-   "type": "Gas"
-  },
-  "9": {
-   "plumes": 17,
-   "type": "Oil"
-  },
-  "10": {
-   "plumes": 3,
-   "type": "Landfill/Urban"
-  },
-  "11": {
-   "plumes": 54,
-   "type": "Landfill/Urban"
-  },
-  "12": {
-   "plumes": 11,
-   "type": "Landfill/Urban"
-  },
-  "13": {
-   "plumes": 56,
-   "type": "Landfill/Urban"
-  },
-  "14": {
-   "plumes": 5,
-   "type": "Landfill/Urban"
-  },
-  "15": {
    "plumes": 0,
    "type": null
   },
-  "16": {
+  "9": {
    "plumes": 5,
+   "type": "Landfill/Urban"
+  },
+  "10": {
+   "plumes": 3,
+   "type": "Oil"
+  },
+  "11": {
+   "plumes": 12,
+   "type": "Oil"
+  },
+  "12": {
+   "plumes": 53,
+   "type": "Landfill/Urban"
+  },
+  "13": {
+   "plumes": 20,
+   "type": "Landfill/Urban"
+  },
+  "14": {
+   "plumes": 11,
+   "type": "Landfill/Urban"
+  },
+  "15": {
+   "plumes": 3,
+   "type": "Coal"
+  },
+  "16": {
+   "plumes": 57,
    "type": "Landfill/Urban"
   },
   "17": {
@@ -440,135 +440,135 @@
    "type": null
   },
   "19": {
-   "plumes": 0,
-   "type": null
+   "plumes": 3,
+   "type": "Landfill/Urban"
   },
   "20": {
-   "plumes": 1,
+   "plumes": 4,
    "type": "Landfill/Urban"
   },
   "21": {
+   "plumes": 13,
+   "type": "Gas"
+  },
+  "22": {
    "plumes": 0,
    "type": null
   },
-  "22": {
-   "plumes": 13,
-   "type": "Coal"
-  },
   "23": {
-   "plumes": 25,
+   "plumes": 4,
    "type": "Landfill/Urban"
   },
   "24": {
-   "plumes": 0,
-   "type": null
+   "plumes": 2,
+   "type": "Landfill/Urban"
   },
   "25": {
    "plumes": 0,
    "type": null
   },
   "26": {
-   "plumes": 3,
+   "plumes": 12,
    "type": "Coal"
   },
   "27": {
-   "plumes": 1,
-   "type": "Gas"
+   "plumes": 0,
+   "type": null
   },
   "28": {
-   "plumes": 35,
-   "type": "Landfill/Urban"
+   "plumes": 0,
+   "type": null
   },
   "29": {
-   "plumes": 0,
-   "type": null
-  },
-  "30": {
-   "plumes": 1,
+   "plumes": 36,
    "type": "Landfill/Urban"
   },
-  "31": {
+  "30": {
    "plumes": 0,
    "type": null
   },
+  "31": {
+   "plumes": 5,
+   "type": "Landfill/Urban"
+  },
   "32": {
-   "plumes": 4,
-   "type": "Oil"
+   "plumes": 0,
+   "type": null
   },
   "33": {
    "plumes": 2,
    "type": "Landfill/Urban"
   },
   "34": {
-   "plumes": 2,
-   "type": "Gas"
+   "plumes": 0,
+   "type": null
   },
   "35": {
    "plumes": 0,
    "type": null
   },
   "36": {
+   "plumes": 0,
+   "type": null
+  },
+  "37": {
+   "plumes": 2,
+   "type": "Landfill/Urban"
+  },
+  "38": {
+   "plumes": 19,
+   "type": "Coal"
+  },
+  "39": {
    "plumes": 1,
    "type": "Landfill/Urban"
   },
-  "37": {
-   "plumes": 0,
-   "type": null
-  },
-  "38": {
-   "plumes": 3,
-   "type": "Landfill/Urban"
-  },
-  "39": {
-   "plumes": 0,
-   "type": null
-  },
   "40": {
-   "plumes": 4,
-   "type": "Landfill/Urban"
+   "plumes": 0,
+   "type": null
   },
   "41": {
    "plumes": 0,
    "type": null
   },
   "42": {
-   "plumes": 1,
-   "type": "Oil"
+   "plumes": 0,
+   "type": null
   },
   "43": {
-   "plumes": 4,
-   "type": "Landfill/Urban"
+   "plumes": 0,
+   "type": null
   },
   "44": {
    "plumes": 0,
    "type": null
   },
   "45": {
-   "plumes": 0,
-   "type": null
+   "plumes": 3,
+   "type": "Landfill/Urban"
   },
   "46": {
-   "plumes": 4,
-   "type": "Coal"
-  },
-  "47": {
-   "plumes": 0,
-   "type": null
-  },
-  "48": {
-   "plumes": 0,
-   "type": null
-  },
-  "49": {
    "plumes": 1,
    "type": "Landfill/Urban"
   },
+  "47": {
+   "plumes": 9,
+   "type": "Landfill/Urban"
+  },
+  "48": {
+   "plumes": 2,
+   "type": "Landfill/Urban"
+  },
+  "49": {
+   "plumes": 17,
+   "type": "Landfill/Urban"
+  },
   "50": {
-   "plumes": 0,
-   "type": null
+   "plumes": 2,
+   "type": "Coal"
   },
   "51": {
-   "plumes": 2,
+   "plumes": 4,
    "type": "Landfill/Urban"
   },
   "52": {
@@ -576,6 +576,22 @@
    "type": null
   },
   "53": {
+   "plumes": 0,
+   "type": null
+  },
+  "54": {
+   "plumes": 0,
+   "type": null
+  },
+  "55": {
+   "plumes": 2,
+   "type": "Landfill/Urban"
+  },
+  "56": {
+   "plumes": 0,
+   "type": null
+  },
+  "57": {
    "plumes": 0,
    "type": null
   }
