@@ -1,0 +1,7 @@
+.venv/
+node_modules/
+data/raw/
+__pycache__/
+.pytest_cache/
+frontend/dist/
+*.log

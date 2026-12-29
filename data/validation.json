@@ -1,0 +1,583 @@
+{
+ "source": "Schuit et al. 2023, TROPOMI plumes of 2021",
+ "url": "https://doi.org/10.5281/zenodo.8087134",
+ "radius_km": 40,
+ "min_confidence": 0.5,
+ "published_plumes": 774,
+ "match": {
+  "all": {
+   "hotspots": 53,
+   "matched": 33,
+   "rate": 0.6226415094339622,
+   "anywhere": {
+    "rate": 0.18893396226415096,
+    "p": 0.0004997501249375312
+   },
+   "nearby": {
+    "rate": 0.23858490566037738,
+    "p": 0.0004997501249375312
+   }
+  },
+  "repeat": {
+   "hotspots": 19,
+   "matched": 15,
+   "rate": 0.7894736842105263,
+   "anywhere": {
+    "rate": 0.18986842105263155,
+    "p": 0.0004997501249375312
+   },
+   "nearby": {
+    "rate": 0.26671052631578945,
+    "p": 0.0004997501249375312
+   }
+  },
+  "single": {
+   "hotspots": 34,
+   "matched": 18,
+   "rate": 0.5294117647058824,
+   "anywhere": {
+    "rate": 0.1884117647058823,
+    "p": 0.0004997501249375312
+   },
+   "nearby": {
+    "rate": 0.22286764705882353,
+    "p": 0.0004997501249375312
+   }
+  },
+  "no_warning": {
+   "hotspots": 34,
+   "matched": 21,
+   "rate": 0.6176470588235294,
+   "anywhere": {
+    "rate": 0.18905882352941175,
+    "p": 0.0004997501249375312
+   },
+   "nearby": {
+    "rate": 0.22776470588235292,
+    "p": 0.0004997501249375312
+   }
+  },
+  "warning": {
+   "hotspots": 19,
+   "matched": 12,
+   "rate": 0.631578947368421,
+   "anywhere": {
+    "rate": 0.18871052631578944,
+    "p": 0.0004997501249375312
+   },
+   "nearby": {
+    "rate": 0.2579473684210526,
+    "p": 0.0009995002498750624
+   }
+  }
+ },
+ "clusters": {
+  "total": 32,
+  "visible": 31,
+  "found": 15,
+  "list": [
+   {
+    "lat": 23.84,
+    "lon": 90.39,
+    "plumes": 64,
+    "type": "Landfill/Urban",
+    "place": "Near Dhaka (Bangladesh)",
+    "days_visible": 2,
+    "found": true
+   },
+   {
+    "lat": 31.51,
+    "lon": 74.37,
+    "plumes": 63,
+    "type": "Landfill/Urban",
+    "place": "Near Lahore (Pakistan)",
+    "days_visible": 5,
+    "found": true
+   },
+   {
+    "lat": 28.59,
+    "lon": 77.36500000000001,
+    "plumes": 58,
+    "type": "Landfill/Urban",
+    "place": "15 km E of Delhi",
+    "days_visible": 10,
+    "found": true
+   },
+   {
+    "lat": 27.34,
+    "lon": 95.37,
+    "plumes": 57,
+    "type": "Oil",
+    "place": "48 km E of Dibrugarh",
+    "days_visible": 2,
+    "found": false
+   },
+   {
+    "lat": 22.99,
+    "lon": 72.58,
+    "plumes": 36,
+    "type": "Oil",
+    "place": "Near Ahmedabad",
+    "days_visible": 9,
+    "found": false
+   },
+   {
+    "lat": 34.02,
+    "lon": 71.65,
+    "plumes": 36,
+    "type": "Landfill/Urban",
+    "place": "Near Peshawar (Pakistan)",
+    "days_visible": 4,
+    "found": true
+   },
+   {
+    "lat": 23.69,
+    "lon": 86.45,
+    "plumes": 36,
+    "type": "Coal",
+    "place": "12 km S of Dhanbad",
+    "days_visible": 4,
+    "found": false
+   },
+   {
+    "lat": 31.42,
+    "lon": 73.18,
+    "plumes": 30,
+    "type": "Landfill/Urban",
+    "place": "Near Faisalabad (Pakistan)",
+    "days_visible": 7,
+    "found": false
+   },
+   {
+    "lat": 26.615000000000002,
+    "lon": 80.65,
+    "plumes": 28,
+    "type": "Landfill/Urban",
+    "place": "37 km NE of Kanpur",
+    "days_visible": 8,
+    "found": false
+   },
+   {
+    "lat": 32.12,
+    "lon": 74.21,
+    "plumes": 25,
+    "type": "Landfill/Urban",
+    "place": "65 km N of Lahore (Pakistan)",
+    "days_visible": 6,
+    "found": true
+   },
+   {
+    "lat": 17.5,
+    "lon": 78.565,
+    "plumes": 24,
+    "type": "Landfill/Urban",
+    "place": "15 km NE of Hyderabad",
+    "days_visible": 3,
+    "found": false
+   },
+   {
+    "lat": 33.665,
+    "lon": 73.02,
+    "plumes": 24,
+    "type": "Landfill/Urban",
+    "place": "Near Islamabad (Pakistan)",
+    "days_visible": 4,
+    "found": false
+   },
+   {
+    "lat": 23.29,
+    "lon": 90.29,
+    "plumes": 21,
+    "type": "Landfill/Urban",
+    "place": "59 km S of Dhaka (Bangladesh)",
+    "days_visible": 5,
+    "found": false
+   },
+   {
+    "lat": 19.18,
+    "lon": 72.96,
+    "plumes": 17,
+    "type": "Gas",
+    "place": "14 km NE of Mumbai",
+    "days_visible": 3,
+    "found": true
+   },
+   {
+    "lat": 22.29,
+    "lon": 73.17,
+    "plumes": 17,
+    "type": "Oil",
+    "place": "Near Vadodara",
+    "days_visible": 7,
+    "found": true
+   },
+   {
+    "lat": 30.205,
+    "lon": 71.485,
+    "plumes": 12,
+    "type": "Landfill/Urban",
+    "place": "Near Multan (Pakistan)",
+    "days_visible": 3,
+    "found": true
+   },
+   {
+    "lat": 26.48,
+    "lon": 80.17,
+    "plumes": 11,
+    "type": "Landfill/Urban",
+    "place": "16 km W of Kanpur",
+    "days_visible": 8,
+    "found": false
+   },
+   {
+    "lat": 26.94,
+    "lon": 80.94,
+    "plumes": 9,
+    "type": "Landfill/Urban",
+    "place": "Near Lucknow",
+    "days_visible": 8,
+    "found": true
+   },
+   {
+    "lat": 23.3,
+    "lon": 90.935,
+    "plumes": 8,
+    "type": "Landfill/Urban",
+    "place": "69 km SW of Agartala",
+    "days_visible": 6,
+    "found": false
+   },
+   {
+    "lat": 31.11,
+    "lon": 74.965,
+    "plumes": 8,
+    "type": "Landfill/Urban",
+    "place": "59 km S of Amritsar",
+    "days_visible": 5,
+    "found": true
+   },
+   {
+    "lat": 20.97,
+    "lon": 85.195,
+    "plumes": 6,
+    "type": "Coal",
+    "place": "99 km NW of Bhubaneswar",
+    "days_visible": 2,
+    "found": true
+   },
+   {
+    "lat": 27.25,
+    "lon": 78.02,
+    "plumes": 6,
+    "type": "Landfill/Urban",
+    "place": "Near Agra",
+    "days_visible": 10,
+    "found": false
+   },
+   {
+    "lat": 29.25,
+    "lon": 76.99,
+    "plumes": 6,
+    "type": "Landfill/Urban",
+    "place": "74 km N of Delhi",
+    "days_visible": 9,
+    "found": false
+   },
+   {
+    "lat": 24.17,
+    "lon": 90.53,
+    "plumes": 6,
+    "type": "Landfill/Urban",
+    "place": "42 km N of Dhaka (Bangladesh)",
+    "days_visible": 2,
+    "found": true
+   },
+   {
+    "lat": 21.17,
+    "lon": 72.88499999999999,
+    "plumes": 6,
+    "type": "Gas",
+    "place": "Near Surat",
+    "days_visible": 8,
+    "found": true
+   },
+   {
+    "lat": 24.915,
+    "lon": 67.605,
+    "plumes": 6,
+    "type": "Landfill/Urban",
+    "place": "60 km E of Karachi (Pakistan)",
+    "days_visible": 0,
+    "found": false
+   },
+   {
+    "lat": 21.65,
+    "lon": 94.6,
+    "plumes": 5,
+    "type": "Landfill/Urban",
+    "place": "75 km SW of Monywa (Myanmar)",
+    "days_visible": 4,
+    "found": false
+   },
+   {
+    "lat": 26.83,
+    "lon": 76.08,
+    "plumes": 5,
+    "type": "Landfill/Urban",
+    "place": "30 km E of Jaipur",
+    "days_visible": 8,
+    "found": true
+   },
+   {
+    "lat": 23.86,
+    "lon": 89.84,
+    "plumes": 5,
+    "type": "Landfill/Urban",
+    "place": "58 km W of Dhaka (Bangladesh)",
+    "days_visible": 5,
+    "found": false
+   },
+   {
+    "lat": 22.55,
+    "lon": 88.25,
+    "plumes": 5,
+    "type": "Gas",
+    "place": "Near Kolkata",
+    "days_visible": 5,
+    "found": false
+   },
+   {
+    "lat": 13.03,
+    "lon": 77.61,
+    "plumes": 5,
+    "type": "Landfill/Urban",
+    "place": "Near Bengaluru",
+    "days_visible": 3,
+    "found": true
+   },
+   {
+    "lat": 30.79,
+    "lon": 75.69,
+    "plumes": 5,
+    "type": "Landfill/Urban",
+    "place": "20 km SW of Ludhiana",
+    "days_visible": 7,
+    "found": false
+   }
+  ]
+ },
+ "hotspots": {
+  "1": {
+   "plumes": 56,
+   "type": "Landfill/Urban"
+  },
+  "2": {
+   "plumes": 17,
+   "type": "Oil"
+  },
+  "3": {
+   "plumes": 6,
+   "type": "Gas"
+  },
+  "4": {
+   "plumes": 18,
+   "type": "Landfill/Urban"
+  },
+  "5": {
+   "plumes": 4,
+   "type": "Landfill/Urban"
+  },
+  "6": {
+   "plumes": 7,
+   "type": "Landfill/Urban"
+  },
+  "7": {
+   "plumes": 6,
+   "type": "Landfill/Urban"
+  },
+  "8": {
+   "plumes": 13,
+   "type": "Gas"
+  },
+  "9": {
+   "plumes": 17,
+   "type": "Oil"
+  },
+  "10": {
+   "plumes": 3,
+   "type": "Landfill/Urban"
+  },
+  "11": {
+   "plumes": 54,
+   "type": "Landfill/Urban"
+  },
+  "12": {
+   "plumes": 11,
+   "type": "Landfill/Urban"
+  },
+  "13": {
+   "plumes": 56,
+   "type": "Landfill/Urban"
+  },
+  "14": {
+   "plumes": 5,
+   "type": "Landfill/Urban"
+  },
+  "15": {
+   "plumes": 0,
+   "type": null
+  },
+  "16": {
+   "plumes": 5,
+   "type": "Landfill/Urban"
+  },
+  "17": {
+   "plumes": 0,
+   "type": null
+  },
+  "18": {
+   "plumes": 0,
+   "type": null
+  },
+  "19": {
+   "plumes": 0,
+   "type": null
+  },
+  "20": {
+   "plumes": 1,
+   "type": "Landfill/Urban"
+  },
+  "21": {
+   "plumes": 0,
+   "type": null
+  },
+  "22": {
+   "plumes": 13,
+   "type": "Coal"
+  },
+  "23": {
+   "plumes": 25,
+   "type": "Landfill/Urban"
+  },
+  "24": {
+   "plumes": 0,
+   "type": null
+  },
+  "25": {
+   "plumes": 0,
+   "type": null
+  },
+  "26": {
+   "plumes": 3,
+   "type": "Coal"
+  },
+  "27": {
+   "plumes": 1,
+   "type": "Gas"
+  },
+  "28": {
+   "plumes": 35,
+   "type": "Landfill/Urban"
+  },
+  "29": {
+   "plumes": 0,
+   "type": null
+  },
+  "30": {
+   "plumes": 1,
+   "type": "Landfill/Urban"
+  },
+  "31": {
+   "plumes": 0,
+   "type": null
+  },
+  "32": {
+   "plumes": 4,
+   "type": "Oil"
+  },
+  "33": {
+   "plumes": 2,
+   "type": "Landfill/Urban"
+  },
+  "34": {
+   "plumes": 2,
+   "type": "Gas"
+  },
+  "35": {
+   "plumes": 0,
+   "type": null
+  },
+  "36": {
+   "plumes": 1,
+   "type": "Landfill/Urban"
+  },
+  "37": {
+   "plumes": 0,
+   "type": null
+  },
+  "38": {
+   "plumes": 3,
+   "type": "Landfill/Urban"
+  },
+  "39": {
+   "plumes": 0,
+   "type": null
+  },
+  "40": {
+   "plumes": 4,
+   "type": "Landfill/Urban"
+  },
+  "41": {
+   "plumes": 0,
+   "type": null
+  },
+  "42": {
+   "plumes": 1,
+   "type": "Oil"
+  },
+  "43": {
+   "plumes": 4,
+   "type": "Landfill/Urban"
+  },
+  "44": {
+   "plumes": 0,
+   "type": null
+  },
+  "45": {
+   "plumes": 0,
+   "type": null
+  },
+  "46": {
+   "plumes": 4,
+   "type": "Coal"
+  },
+  "47": {
+   "plumes": 0,
+   "type": null
+  },
+  "48": {
+   "plumes": 0,
+   "type": null
+  },
+  "49": {
+   "plumes": 1,
+   "type": "Landfill/Urban"
+  },
+  "50": {
+   "plumes": 0,
+   "type": null
+  },
+  "51": {
+   "plumes": 2,
+   "type": "Landfill/Urban"
+  },
+  "52": {
+   "plumes": 0,
+   "type": null
+  },
+  "53": {
+   "plumes": 0,
+   "type": null
+  }
+ }
+}

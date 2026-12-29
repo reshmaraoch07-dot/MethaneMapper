@@ -1,0 +1,12 @@
+numpy
+scipy
+pandas
+h5py
+requests
+torch
+fastapi
+uvicorn
+sqlalchemy
+pytest
+httpx
+pillow
